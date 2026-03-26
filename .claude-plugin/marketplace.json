@@ -1,0 +1,22 @@
+{
+    "name": "shawn-choleva-ai",
+    "owner": {
+        "name": "Shawn Choleva"
+    },
+    "plugins": [
+        {
+            "name": "mentor",
+            "source": {
+                "source": "github",
+                "repo": "ShawnCholeva/mentor"
+            }
+        },
+        {
+            "name": "devx",
+            "source": {
+                "source": "github",
+                "repo": "ShawnCholeva/devx"
+            }
+        }
+    ]
+}
